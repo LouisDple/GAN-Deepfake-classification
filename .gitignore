@@ -1,0 +1,11 @@
+﻿# Environnements et cache Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datasets et fichiers lourds (ajoute tes dossiers de données ici)
+data/
+*.png
